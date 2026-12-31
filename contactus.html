@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(255,255,255,0.05);
+        }
+
+        nav h2 {
+            color: #00d4ff;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        /* Main Section */
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 20px;
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .contact-info h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info h1 span {
+            color: #00d4ff;
+        }
+
+        .contact-info p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            background: rgba(255,255,255,0.08);
+            padding: 18px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .info-item:hover {
+            transform: translateX(8px);
+            background: rgba(255,255,255,0.15);
+        }
+
+        .info-item h3 {
+            color: #00d4ff;
+            margin-bottom: 8px;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            flex: 1;
+            min-width: 280px;
+            background: rgba(255,255,255,0.08);
+            padding: 35px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .contact-form h2 {
+            margin-bottom: 25px;
+            color: #00d4ff;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .input-group input,
+        .input-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            outline: none;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.12);
+            color: white;
+            font-size: 15px;
+        }
+
+        .input-group input::placeholder,
+        .input-group textarea::placeholder {
+            color: #b8c4d4;
+        }
+
+        .input-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background: #00d4ff;
+            color: #141e30;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0,0,0,0.2);
+            color: #aaa;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .contact-info h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>MY WEBSITE</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+
+            <h1>Get In <span>Touch</span></h1>
+
+            <p>
+                Have a question or want to work together?
+                We would love to hear from you!
+                Send us a message and we will get back to you.
+            </p>
+
+            <div class="info-item">
+                <h3>📧 Email</h3>
+                <p>info@mywebsite.com</p>
+            </div>
+
+            <div class="info-item">
+                <h3>📞 Phone</h3>
+                <p>+94 77 123 4567</p>
+            </div>
+
+            <div class="info-item">
+                <h3>📍 Location</h3>
+                <p>Colombo, Sri Lanka</p>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+
+                <div class="input-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                    placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                    placeholder="Enter subject">
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                    placeholder="Write your message here..."
+                    required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Send Message ✉
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
